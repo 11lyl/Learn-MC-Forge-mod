@@ -17,6 +17,7 @@ import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import net.minecraftforge.fml.config.ModConfig;
+import net.minecraftforge.fml.ModLoadingContext;
 import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
 import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
@@ -33,9 +34,9 @@ public class    LearnMod
     private static final Logger LOGGER = LogUtils.getLogger();
 
 
-    public LearnMod(FMLJavaModLoadingContext context)
+    public LearnMod()
     {
-        IEventBus modEventBus = context.getModEventBus();
+        IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
 
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
@@ -50,7 +51,7 @@ public class    LearnMod
         modEventBus.addListener(this::addCreative);
 
         // Register our mod's ForgeConfigSpec so that Forge can create and load the config file for us
-        context.registerConfig(ModConfig.Type.COMMON, com.lyl.learnmod.Config.SPEC);
+        ModLoadingContext.get().registerConfig(ModConfig.Type.COMMON, com.lyl.learnmod.Config.SPEC);
     }
 
     private void commonSetup(final FMLCommonSetupEvent event)

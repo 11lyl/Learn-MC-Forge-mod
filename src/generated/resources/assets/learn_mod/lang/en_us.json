@@ -13,7 +13,13 @@
   "item.learn_mod.meta_glass": "Meta Glass",
   "item.learn_mod.phase_fabric": "Phase Fabric",
   "item.learn_mod.plastanium": "Plastanium",
+  "item.learn_mod.prospector": "Prospector",
   "item.learn_mod.strawberry": "Strawberry",
   "itemGroup.learnmod_tab": "Learn Mod",
-  "itemGroup.mindustry_tab": "Mindustry Tab"
+  "itemGroup.mindustry_tab": "Mindustry Tab",
+  "message.learn_mod.prospector.found": "Found %1$s @ %2$s, %3$s, %4$s",
+  "message.learn_mod.prospector.none_area": "No ore found in the 9x9 area below.",
+  "message.learn_mod.prospector.none_precise": "No ore found straight down.",
+  "tooltip.learn_mod.prospector.area": "Right-click a block: scan the 9x9 area below",
+  "tooltip.learn_mod.prospector.precise": "Sneak + right-click: scan only the column below"
 }

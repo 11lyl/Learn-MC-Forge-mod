@@ -2,6 +2,7 @@ package com.lyl.learnmod.datagen;
 
 import com.lyl.learnmod.LearnMod;
 import com.lyl.learnmod.block.ModBlocks;
+import com.lyl.learnmod.tag.ModItemTags;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.recipes.FinishedRecipe;
 import net.minecraft.resources.ResourceLocation;
@@ -40,5 +41,13 @@ public class ModRecipeProvider extends RecipeProvider {
                 .unlockedBy("has_copper_wall", has(ModBlocks.COPPER_WALL.get()))
                 // 显式给配方 id 加本模组的命名空间，否则默认会落到 minecraft: 下
                 .save(writer, new ResourceLocation(LearnMod.MOD_ID, "copper_from_copper_wall"));
+
+        // 糖：3 个「甜味材料」→ 3 个糖。材料用物品标签，甜菜根和草莓都算，
+        // 演示 ModItemTags.SUGAR_TADS 的用法（define 直接吃 TagKey）
+        ShapedRecipeBuilder.shaped(RecipeCategory.FOOD, Items.SUGAR, 3)
+                .pattern("###")
+                .define('#', ModItemTags.SUGAR_TADS)
+                .unlockedBy("has_sugar_material", has(ModItemTags.SUGAR_TADS))
+                .save(writer, new ResourceLocation(LearnMod.MOD_ID, "sugar_from_sugar_tags"));
     }
 }

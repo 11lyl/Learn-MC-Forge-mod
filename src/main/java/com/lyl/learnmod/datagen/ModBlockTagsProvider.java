@@ -2,6 +2,7 @@ package com.lyl.learnmod.datagen;
 
 import com.lyl.learnmod.LearnMod;
 import com.lyl.learnmod.block.ModBlocks;
+import com.lyl.learnmod.tag.ModBlockTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.tags.BlockTags;
@@ -40,5 +41,16 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
         tag(BlockTags.NEEDS_IRON_TOOL)
                 .add(ModBlocks.LEAD_ORE.get())
                 .add(ModBlocks.GRAPHITE_ORE.get());
+
+        tag(ModBlockTags.ORE_TADS)
+                .add(ModBlocks.GRAPHITE_ORE.get())
+                .add(ModBlocks.LEAD_ORE.get())
+                .addTag(BlockTags.COAL_ORES)
+                .addTag(BlockTags.IRON_ORES)
+                .addTag(BlockTags.GOLD_ORES)
+                .addTag(BlockTags.DIAMOND_ORES)
+                .addTag(BlockTags.EMERALD_ORES)
+                .addTag(BlockTags.LAPIS_ORES)
+                .addTag(BlockTags.REDSTONE_ORES);
     }
 }

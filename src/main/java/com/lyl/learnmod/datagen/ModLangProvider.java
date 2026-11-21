@@ -35,6 +35,13 @@ public class ModLangProvider extends LanguageProvider {
             addItem(ModItems.ANTHRACITE, "无烟煤");
             addItem(ModItems.PROSPECTOR, "矿物探测器");
 
+            // ---------- 矿物探测器的聊天提示 / 物品说明 ----------
+            add("message.learn_mod.prospector.found", "发现 %1$s @ %2$s, %3$s, %4$s");
+            add("message.learn_mod.prospector.none_area", "下方 9x9 范围内没有发现矿物。");
+            add("message.learn_mod.prospector.none_precise", "正下方没有发现矿物。");
+            add("tooltip.learn_mod.prospector.area", "右键方块：扫描下方 9x9 范围");
+            add("tooltip.learn_mod.prospector.precise", "潜行右键：只扫描正下方一列");
+
             // ---------- 方块 ----------
             addBlock(ModBlocks.LEAD_ORE, "铅矿石");
             addBlock(ModBlocks.GRAPHITE_ORE, "石墨矿石");
@@ -60,6 +67,13 @@ public class ModLangProvider extends LanguageProvider {
             addItem(ModItems.ANTHRACITE, "Anthracite");
             addItem(ModItems.PROSPECTOR, "Prospector");
 
+            // ---------- prospector messages / tooltip ----------
+            add("message.learn_mod.prospector.found", "Found %1$s @ %2$s, %3$s, %4$s");
+            add("message.learn_mod.prospector.none_area", "No ore found in the 9x9 area below.");
+            add("message.learn_mod.prospector.none_precise", "No ore found straight down.");
+            add("tooltip.learn_mod.prospector.area", "Right-click a block: scan the 9x9 area below");
+            add("tooltip.learn_mod.prospector.precise", "Sneak + right-click: scan only the column below");
+
             // ---------- blocks ----------
             addBlock(ModBlocks.LEAD_ORE, "Lead Ore");
             addBlock(ModBlocks.GRAPHITE_ORE, "Graphite Ore");
@@ -67,10 +81,6 @@ public class ModLangProvider extends LanguageProvider {
             addBlock(ModBlocks.PHASE_FABRIC_WALL, "Phase Fabric Wall");
             addBlock(ModBlocks.PLASTANIUM_WALL, "Plastanium Wall");
             addBlock(ModBlocks.COPPER_WALL, "Copper Wall");
-            addItem(ModItems.CHEESE, "Cheese");
-            addItem(ModItems.CORN, "Corn");
-            addItem(ModItems.STRAWBERRY, "Strawberry");
-            addItem(ModItems.ANTHRACITE, "Anthracite");
 
             // ---------- creative tab ----------
             add("itemGroup.mindustry_tab", "Mindustry Tab");

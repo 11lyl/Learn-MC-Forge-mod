@@ -13,7 +13,13 @@
   "item.learn_mod.meta_glass": "钢化玻璃",
   "item.learn_mod.phase_fabric": "相织布",
   "item.learn_mod.plastanium": "塑钢",
+  "item.learn_mod.prospector": "矿物探测器",
   "item.learn_mod.strawberry": "草莓",
   "itemGroup.learnmod_tab": "Learn Mod",
-  "itemGroup.mindustry_tab": "像素工厂"
+  "itemGroup.mindustry_tab": "像素工厂",
+  "message.learn_mod.prospector.found": "发现 %1$s @ %2$s, %3$s, %4$s",
+  "message.learn_mod.prospector.none_area": "下方 9x9 范围内没有发现矿物。",
+  "message.learn_mod.prospector.none_precise": "正下方没有发现矿物。",
+  "tooltip.learn_mod.prospector.area": "右键方块：扫描下方 9x9 范围",
+  "tooltip.learn_mod.prospector.precise": "潜行右键：只扫描正下方一列"
 }
